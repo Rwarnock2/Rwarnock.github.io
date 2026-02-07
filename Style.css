@@ -1,0 +1,60 @@
+
+header {
+    background-color:#cf705f; 
+    height: 19%;
+}
+
+nav {
+    background-color:#aa9daa;
+    width:30%;
+    height:50%;
+    float:left;
+    color: white;
+}
+
+main {
+    background-color:#c697d8;
+    height:50%;
+}
+
+footer {
+    background-color:#cdceff;
+    clear:both;
+    height:30%;
+}
+
+header h2 {
+
+    color: rgb(255, 255, 255);
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  color: white
+}
+#countdown {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 40%;
+  margin-left: 25%;
+}
+
+#timer {
+  font-size: 3rem;
+  letter-spacing: 3px;
+}
+
+.timer-unit {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  display: block;
+}
